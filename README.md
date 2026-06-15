@@ -1,0 +1,1 @@
+![](/assets/jpmc_logo.png)
